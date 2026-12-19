@@ -1,0 +1,17 @@
+[Unit]
+Description=Binance BTCUSDT perp order-book recorder
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=__USER__
+WorkingDirectory=__ROOT__
+Environment=DATA_DIR=__ROOT__/data/raw
+Environment=SYMBOL=btcusdt
+ExecStart=__ROOT__/.venv/bin/python recorder/record.py
+Restart=always
+RestartSec=5
+MemoryMax=600M
+
+[Install]
+WantedBy=multi-user.target

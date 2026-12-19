@@ -1,0 +1,7 @@
+numpy
+pandas>=2.2
+pyarrow
+websockets>=12
+lightgbm
+pytest
+scikit-learn

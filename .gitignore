@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Data and large outputs (recorded data stays local; ~0.5 GB and growing)
+data/
+results/**/*.parquet
+
+# Run logs and console output
+*.log
+*.out
+
+# Local backups
+*.bak-*
+
+# Machine-specific settings (phone IPs and Termux users)
+scripts/phones.local.cmd
+scripts/phones.local.json
+
+# Misc
+.wtest

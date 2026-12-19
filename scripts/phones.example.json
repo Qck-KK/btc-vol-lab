@@ -1,0 +1,4 @@
+{
+  "phone":  {"host": "<lan-ip-phone1>",       "user": "<termux-user-phone1>"},
+  "phone2": {"host": "<tailscale-ip-phone2>", "user": "<termux-user-phone2>"}
+}
